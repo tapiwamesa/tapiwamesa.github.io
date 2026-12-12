@@ -1,334 +1,300 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tapiwa Mesa</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="main.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tapiwa Mesa, data analyst</title>
+  <meta name="claude:search" content="A personal portfolio website for a data analyst, themed around operations research and game theory. Visitors rotate the objective of an interactive linear programme in the hero, filter a list of data science projects, and play a five-round repeated Prisoner's Dilemma against tit-for-tat. Graph-paper grey with navy, highlighter yellow and cobalt.">
+  <meta name="description" content="Tapiwa Mesa is a senior data analyst in Harare working across operations research, statistics and behavioural decision-making.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Header -->
-    <header id="header">
-        <div class="container">
-            <a href="index.html" class="logo">Home | </a>
-            
-            <button class="menu-toggle" aria-label="Menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            
-            <nav id="nav">
-                <ul>
-                    <li><a href="#projects" class="nav-button">View My Work</a></li>
-                    <li><a href="assets\cv\TapiwaMesa_Resume.pdf" target="_blank" class="nav-button outline">Resume ↗</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-            
-            <div class="profile-pic-container">
-                <img src="images\profile.jpg" alt="Profile" class="profile-pic">
-            </div>
-        </div>
-    </header>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Hero Section -->
-    <section id="hero">
-        <div class="container">
-            <h1>Tapiwa Mesa</h1>
-            <h2>Senior Data Analyst | BI Specialist | Data-Driven Strategist</h2>
-            <p>Transforming raw data into actionable insights through analytics, visualization and machine learning.</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="button">View My Work</a>
-                <a href="assets\cv\TapiwaMesa_Resume.pdf" target="_blank" class="button outline">Download Resume</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Me Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <p class="about-text">
-                    A Data Analyst dedicated to developing business intelligence solutions that leverage best practice technologies to deliver data-driven insights. With over 5 years of experience in data analytics and reporting, statistical analysis 
-                    and business intelligence.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills & Tools Section -->
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title">Skills & Tools</h2>
-            <div class="skills-grid">
-                <!-- Technical Skills -->
-                <div class="skill-category">
-                    <h3><i class="fas fa-laptop-code"></i> Technical Skills</h3>
-                    <ul class="skills-list">
-                        <li><i class="fas fa-code"></i> Data Analysis & Manipulation</li>
-                        <li><i class="fas fa-database"></i> Database Management</li>
-                        <li><i class="fas fa-chart-line"></i> Data Visualization </li>
-                        <li><i class="fas fa-robot"></i> Machine Learning</li>
-                        <li><i class="fas fa-cloud"></i> Cloud Computing</li>
-                    </ul>
-                </div>
-                
-                <!-- Tools -->
-                <div class="skill-category">
-                    <h3><i class="fas fa-tools"></i> Tools</h3>
-                    <ul class="skills-list">
-                        <li><i class="fab fa-microsoft"></i> Power BI</li>
-                        <li><i class="fas fa-file-excel"></i> Excel</li>
-                        <li><i class="fab fa-google"></i> Google Sheets</li>
-                        <li><i class="fas fa-database"></i> SQL</li>
-                        <li><i class="fab fa-python"></i> Python</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Work History Section -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Work History</h2>
-            <div class="timeline">
-                <!-- Nestlé -->
-                <div class="timeline-item">
-                    <div class="timeline-date">Feb 2022 – Sept 2024</div>
-                    <div class="timeline-content">
-                        <h3>Data Analyst</h3>
-                        <h4>Nestlé – Harare, Zw</h4>
-                        <ul>
-                            <li><i class="fas fa-chart-line"></i> Designed and developed a BI Report for daily sales tracking, BU targets monitoring and business analysis improving decision-making efficiency</li>
-                            <li><i class="fas fa-robot"></i> Developed an Accounts Receivables Report in Power BI, integrated with SAP BW and automated via Power Automate, enabling real-time financial oversight for management</li>
-                            <li><i class="fas fa-users"></i> Led the Zimbabwe Sales Automation Project, training the Merchandising Agency and Distributors to enhance sales operations</li>
-                            <li><i class="fas fa-tachometer-alt"></i> Created a consolidated dashboard for Sales and Inventory using SAP Business Objects, integrating SAP BW with Microsoft Excel for improved reporting</li>
-                            <li><i class="fas fa-search-dollar"></i> Conducted market research and category share analysis, guiding strategic marketing initiatives</li>
-                            <li><i class="fas fa-balance-scale"></i> Performed value chain analysis and competitor price indexing, ensuring competitive pricing for the BU's products</li>
-                            <li><i class="fas fa-calculator"></i> Simulated profitable volume and product mix scenarios for monthly production and sales planning</li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <!-- Zuva Petroleum (formerly BP & Shell Zimbabwe) -->
-                <div class="timeline-item">
-                    <div class="timeline-date">Sep 2019 – Jan 2022</div>
-                    <div class="timeline-content">
-                        <h3>Inventory Analyst</h3>
-                        <h4>Zuva Petroleum (formerly BP & Shell Zimbabwe) – Harare, Zw</h4>
-                        <ul>
-                            <li><i class="fas fa-chart-bar"></i> Led business dynamic forecasting for monthly sales planning, inventory optimization and product loss management</li>
-                            <li><i class="fas fa-truck"></i> Tracking fleet statistics and route optimization, reducing costs and improving delivery efficiency</li>
-                            <li><i class="fas fa-check-double"></i> Product reconciliations with all Terminals and regional LPG suppliers, ensuring accurate stock management</li>
-                            <li><i class="fas fa-warehouse"></i> Managed inventory across three product warehouses (LPG storage, LPG accessories and Lubricants & Oils), maintaining product variances</li>
-                            <li><i class="fas fa-tachometer-alt"></i> Developed an Automated Operations Dashboard, streamlining planning, product allocation and resource utilization across all terminals in Zimbabwe</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-<!-- Featured Projects Section -->
-<section id="projects" class="section">
-    <div class="container">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="projects-carousel">
-            <button class="carousel-button prev" aria-label="Previous projects">
-                <i class="fas fa-chevron-left"></i>
-            </button>
-            
-            <div class="projects-container">
-                <div class="projects-track">
-
-                    <!-- Project 1 -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/zse.jpg" alt="ETL Pipeline">
-                        </div>
-                        <div class="project-content">
-                            <h3>Stock Price prediction using LSTM on ZSE</h3>
-                            <p>A modified RNN that solves the vanishing gradient in LSTM using the three gates architecture.</p>
-                            <ul class="project-tags">
-                                <li><i class="fab fa-python"></i> Python</li>
-								<li><i class="fab fa-google"></i> Colab</li>
-								<li><i class="fas fa-chart-line"></i> Data Viz </li>
-								<li><i class="fas fa-robot"></i> ML</li>
-                            </ul>
-                            <a href="https://github.com/tapiwamesa/LSTM-ZSE-Price-Prediction-/blob/main/Final_Viva.ipynb" class="button">View Project</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 2 -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/ETL.jpg" alt="ETL Pipeline">
-                        </div>
-                        <div class="project-content">
-                            <h3>Zimbabwe Housing Market ETL Pipeline</h3>
-                            <p>Python web scraper, SQL Server storage, and Power BI visualization for housing market analysis.</p>
-                            <ul class="project-tags">
-                                <li><i class="fab fa-python"></i> Python</li>
-                                <li><i class="fas fa-database"></i> SQL</li>
-                                <li><i class="fas fa-chart-bar"></i> Power BI</li>
-                            </ul>
-                            <a href="https://github.com/tapiwamesa/End-to-End-ETL-process-for-Zimbabwe-Housing-Data/blob/main/zw_housing_scrapping.ipynb" class="button">View Project</a>
-                        </div>
-                    </article>
-                    
-                    <!-- Project 3 -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/supermarket.jpg" alt="Superstore Analysis">
-                        </div>
-                        <div class="project-content">
-                            <h3>Global Superstore Analysis</h3>
-                            <p>SQL analysis of shipping costs, profit and discounts to optimize business operations.</p>
-                            <ul class="project-tags">
-                                <li><i class="fas fa-database"></i> SQL</li>
-                                <li><i class="fas fa-chart-pie"></i> Analytics</li>
-                            </ul>
-                            <a href="https://github.com/tapiwamesa/SQL-Projects/blob/main/Sales%20Analysis%20SQL.ipynb" class="button">View Project</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 4 -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/house.jpg" alt="Housing Prediction">
-                        </div>
-                        <div class="project-content">
-                            <h3>Housing Price Prediction App</h3>
-                            <p>Streamlit app for the housing price prediction, continuation of project #2.</p>
-                            <ul class="project-tags">
-                                <li><i class="fab fa-python"></i> Python (scikit-learn)</li>
-                                <li><i class="fas fa-robot"></i> Stream-lit</li>
-                            </ul>
-                            <a href="https://hararehouseprices.streamlit.app/" class="button">View App</a>
-                        </div>
-                    </article>
-
-			<!-- Project # -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/fraud.jpg" alt="Fraud detection">
-                        </div>
-                        <div class="project-content">
-                            <h3>Financial fraud detection using Machine Learning</h3>
-                            <p>Fraud detection using Logistic Regression, Random Forest and Gradient Boosting on a class-imbalanced dataset.</p>
-                            <ul class="project-tags">
-                                <li><i class="fab fa-python"></i> Python (scikit-learn)</li>
-                            </ul>
-                            <a href="https://github.com/tapiwamesa/Bank-Fraud-Detection-Using-Machine-Learning" class="button">View Project</a>
-                        </div>
-                    </article>
-			
-			<!-- Project # -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/L2.jpg" alt="L2 Regularization">
-                        </div>
-                        <div class="project-content">
-                            <h3>Effectivesness of L2 Regularization on Polynomial Features in Prediction</h3>
-                            <p>A comparative analysis of OLS and Polynomial regression in prediction.</p>
-                            <ul class="project-tags">
-                                <li><i class="fab fa-python"></i> Python (scikit-learn)</li>
-                            </ul>
-                            <a href="https://github.com/tapiwamesa/OLS-to-Polynomial-Features-Ridge-Regression" class="button">View Project</a>
-                        </div>
-                    </article>
-
-			<!-- Project # -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/mtn.jpg" alt="Customer churn">
-                        </div>
-                        <div class="project-content">
-                            <h3>Customer churn prediction for MTN Nigeria</h3>
-                            <p>A model that identifies customers who are at high risk of churning based on their historical behavior. (data source: kaggle)</p>
-                            <ul class="project-tags">
-                                <li><i class="fab fa-python"></i> Python (scikit-learn)</li>
-                            </ul>
-                            <a href="https://github.com/tapiwamesa/MTN-Nigeria-customer-churn-prediction-model" class="button">View Project</a>
-                        </div>
-                    </article>
-			
-                    <!-- Project # -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/Covid.jpg" alt="India Covid State Analysis">
-                        </div>
-                        <div class="project-content">
-                            <h3>Indian States Covid-19 Analysis</h3>
-                            <p>A basic python notebook analyzing Indian States covid-19 statistics.</p>
-                            <ul class="project-tags">
-                                <li><i class="fab fa-python"></i> Python (pandas, maplotlib)</li>
-                            </ul>
-                            <a href="https://github.com/tapiwamesa/India_Covid_States/blob/main/India_covid_statewise.ipynb" class="button">View Project</a>
-                        </div>
-                    </article>
-
-                    <!-- To ddd more projects here which are still WIP-->
-                </div>
-            </div>
-            
-            <button class="carousel-button next" aria-label="Next projects">
-                <i class="fas fa-chevron-right"></i>
-            </button>
-        </div>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="wordmark">Tapiwa Mesa</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#game">Play</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/cv/TapiwaMesa_Resume.pdf" class="nav-cv" target="_blank" rel="noopener">Résumé (PDF)</a>
+      </nav>
     </div>
-</section>
+  </header>
 
-    <!-- Get in Touch Section -->
-    <section id="contact" class="section">
-        <div class="container">
-            <h2 class="section-title">Get in Touch</h2>
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <h3><i class="fas fa-paper-plane"></i> Contact Information</h3>
-                    <ul>
-                        <li><i class="fas fa-envelope"></i> tapiwamesah@gmail.com</li>
-                        <li><i class="fas fa-phone"></i> +263 778 911 774</li>
-                        <li><i class="fas fa-map-marker-alt"></i> Harare, Zimbabwe</li>
-                    </ul>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/tapiwamesa/"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/tapiwamesa"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                
-
-            </div>
+  <main id="main">
+    <!-- Hero: live linear programme -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Tapiwa Mesa</h1>
+          <p class="role">Senior data analyst, Harare</p>
+          <p class="lede">I build models that help organisations choose well under constraints: what to produce, what to stock, where to send a truck. Underneath that, I'm interested in how people actually decide, and in using statistics to tell whether a pattern is real.</p>
+          <div class="actions">
+            <a href="#projects" class="btn btn-solid">See projects</a>
+            <a href="assets/cv/TapiwaMesa_Resume.pdf" class="btn btn-line" target="_blank" rel="noopener">Download résumé</a>
+          </div>
         </div>
+
+        <figure class="lp">
+          <canvas id="lp-canvas" tabindex="0" role="img" aria-label="A linear programme with three constraints. The shaded feasible region is a pentagon; the optimal solution moves between its corners as the objective rotates. Use the left and right arrow keys to rotate the objective."></canvas>
+          <figcaption>
+            <span class="lp-readout" aria-live="polite">maximise <i>c</i>·<i>x</i> &nbsp;&rArr;&nbsp; <i>x</i>* = <b id="lp-opt">(3, 4)</b></span>
+            <span class="lp-hint">A product-mix problem. Move your pointer (or use the arrow keys) to change what you're maximising. The best plan always lands on a corner of the shaded region.</span>
+          </figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer id="footer">
-        <div class="container">
-            <p>&copy; <span id="year"></span> mesa</p>
+    <!-- About -->
+    <section class="block" id="about">
+      <div class="wrap about-grid">
+        <div class="about-main">
+          <h2>About</h2>
+          <p>I've spent five years in analytics across fast-moving consumer goods and energy, at Nestlé and at Zuva Petroleum (formerly BP &amp; Shell Zimbabwe). Most of the questions I was handed turned out to be optimisation problems in disguise: the right production mix for the month, how much stock to hold at each terminal, which routes kept the fleet cheapest.</p>
+          <p>What keeps me curious is that the people inside these systems are not the tidy rational agents of a textbook. Distributors, competitors and customers respond to incentives, to each other and to habit. My work now sits where operations research, game theory and behavioural science meet, with statistics as the check on whether any of it holds up in the data.</p>
         </div>
-    </footer>
+        <img src="images/profile.jpg" alt="Portrait of Tapiwa Mesa" class="portrait" width="240" height="240">
+      </div>
 
-    <script>
-        // Current year for footer
-        document.getElementById('year').textContent = new Date().getFullYear();
+      <div class="wrap">
+        <dl class="areas">
+          <div class="area">
+            <dt>Optimisation</dt>
+            <dd>Product-mix and volume scenarios for production planning, inventory optimisation across warehouses, fleet and route planning.</dd>
+          </div>
+          <div class="area">
+            <dt>Statistics and prediction</dt>
+            <dd>Sales forecasting, regularised regression, time-series models and classifiers built for imbalanced, messy data.</dd>
+          </div>
+          <div class="area">
+            <dt>Strategy and behaviour</dt>
+            <dd>Competitor price indexing, category share, and churn read as a behavioural signal rather than just a label to predict.</dd>
+          </div>
+        </dl>
 
-        // Animation delays for project cards
-        document.querySelectorAll('.project-card').forEach((card, index) => {
-            card.style.animationDelay = `${index * 0.1}s`;
-        });
-    </script>
+        <div class="tools">
+          <h3>Tools I use</h3>
+          <ul class="tool-list">
+            <li>Python (pandas, scikit-learn)</li>
+            <li>SQL and SQL Server</li>
+            <li>Power BI</li>
+            <li>Power Automate</li>
+            <li>SAP BW and Business Objects</li>
+            <li>Excel and Google Sheets</li>
+            <li>Streamlit</li>
+            <li>Google Colab</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-	<script src="main.js"></script>
+    <!-- Experience -->
+    <section class="block" id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+
+        <article class="job">
+          <div class="job-head">
+            <p class="job-dates">Feb 2022 – Sep 2024</p>
+            <h3>Data Analyst</h3>
+            <p class="job-org">Nestlé, Harare</p>
+          </div>
+          <ul class="job-list">
+            <li><span class="tag">Optimisation</span>Simulated profitable volume and product-mix scenarios for monthly production and sales planning.</li>
+            <li><span class="tag">Strategy</span>Ran value-chain analysis and competitor price indexing to keep the business unit's pricing competitive.</li>
+            <li><span class="tag">Research</span>Conducted market research and category share analysis that guided marketing strategy.</li>
+            <li><span class="tag">BI</span>Designed a BI report for daily sales tracking and business-unit targets, speeding up decisions.</li>
+            <li><span class="tag">Automation</span>Built an accounts receivable report in Power BI on SAP BW, automated with Power Automate, giving management real-time financial oversight.</li>
+            <li><span class="tag">BI</span>Created a consolidated sales and inventory dashboard in SAP Business Objects, linking SAP BW with Excel.</li>
+            <li><span class="tag">Leadership</span>Led the Zimbabwe Sales Automation Project, training the merchandising agency and distributors.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <p class="job-dates">Sep 2019 – Jan 2022</p>
+            <h3>Inventory Analyst</h3>
+            <p class="job-org">Zuva Petroleum (formerly BP &amp; Shell Zimbabwe), Harare</p>
+          </div>
+          <ul class="job-list">
+            <li><span class="tag">Forecasting</span>Led dynamic forecasting for monthly sales planning, inventory optimisation and product-loss management.</li>
+            <li><span class="tag">Optimisation</span>Tracked fleet statistics and optimised routes, cutting costs and improving delivery times.</li>
+            <li><span class="tag">Optimisation</span>Managed inventory across three warehouses (LPG storage, LPG accessories, lubricants and oils), keeping product variances in check.</li>
+            <li><span class="tag">BI</span>Built an automated operations dashboard for planning, product allocation and resource use across every terminal in Zimbabwe.</li>
+            <li><span class="tag">Controls</span>Reconciled product with all terminals and regional LPG suppliers for accurate stock records.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="block" id="projects">
+      <div class="wrap">
+        <div class="projects-head">
+          <h2>Projects</h2>
+          <div class="filters" role="group" aria-label="Filter projects by method">
+            <button class="filter is-on" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="forecasting" aria-pressed="false">Forecasting</button>
+            <button class="filter" data-filter="classification" aria-pressed="false">Classification</button>
+            <button class="filter" data-filter="regression" aria-pressed="false">Regression</button>
+            <button class="filter" data-filter="analytics" aria-pressed="false">Analytics and ETL</button>
+          </div>
+        </div>
+
+        <ul class="project-list">
+          <li class="project" data-kind="forecasting">
+            <a href="https://github.com/tapiwamesa/Stock-Price-Prediction-on-ZSE-using-RNN-LSTM" target="_blank" rel="noopener">
+              <h3>Stock price forecasting on the Zimbabwe Stock Exchange</h3>
+              <p>An LSTM network, whose three-gate design avoids the vanishing gradients of plain RNNs, trained on ZSE price history.</p>
+              <span class="method">LSTM, time series</span>
+            </a>
+          </li>
+          <li class="project" data-kind="forecasting regression">
+            <a href="https://github.com/tapiwamesa/Urban-Air-Pollution" target="_blank" rel="noopener">
+              <h3>Urban air pollution (PM2.5) prediction</h3>
+              <p>Predicts daily PM2.5 concentration from ground sensors, weather forecasts and Sentinel-5P satellite readings of NO₂, CO and O₃.</p>
+              <span class="method">Supervised regression</span>
+            </a>
+          </li>
+          <li class="project" data-kind="regression">
+            <a href="https://github.com/tapiwamesa/Amini-Soil-Prediction" target="_blank" rel="noopener">
+              <h3>Soil nutrient prediction for maize yield</h3>
+              <p>Predicts 11 soil nutrients for farms across Africa, then works out the gap to a 4 t/ha maize yield target to guide fertiliser use.</p>
+              <span class="method">Multi-output regression</span>
+            </a>
+          </li>
+          <li class="project" data-kind="regression">
+            <a href="https://github.com/tapiwamesa/OLS-to-Polynomial-Features-Ridge-Regression" target="_blank" rel="noopener">
+              <h3>L2 regularisation on polynomial features</h3>
+              <p>Compares ordinary least squares with polynomial regression, and shows how ridge penalties rein in overfitting.</p>
+              <span class="method">OLS, ridge regression</span>
+            </a>
+          </li>
+          <li class="project" data-kind="regression">
+            <a href="https://hararehouseprices.streamlit.app/" target="_blank" rel="noopener">
+              <h3>Harare house price app</h3>
+              <p>A Streamlit app that serves the price model built on the housing pipeline below.</p>
+              <span class="method">scikit-learn, Streamlit</span>
+            </a>
+          </li>
+          <li class="project" data-kind="analytics">
+            <a href="https://github.com/tapiwamesa/End-to-End-ETL-process-for-Zimbabwe-Housing-Data" target="_blank" rel="noopener">
+              <h3>Zimbabwe housing market ETL pipeline</h3>
+              <p>A Python web scraper feeding SQL Server, with Power BI on top for market analysis.</p>
+              <span class="method">Python, SQL, Power BI</span>
+            </a>
+          </li>
+          <li class="project" data-kind="classification">
+            <a href="https://github.com/tapiwamesa/MTN-Nigeria-customer-churn-prediction-model" target="_blank" rel="noopener">
+              <h3>Customer churn at MTN Nigeria</h3>
+              <p>Flags customers at high risk of leaving, based on their past behaviour. Data from Kaggle.</p>
+              <span class="method">Behavioural classification</span>
+            </a>
+          </li>
+          <li class="project" data-kind="classification">
+            <a href="https://github.com/tapiwamesa/Bank-Fraud-Detection-Using-Machine-Learning" target="_blank" rel="noopener">
+              <h3>Financial fraud detection</h3>
+              <p>Logistic regression, random forest and gradient boosting compared on a heavily class-imbalanced dataset.</p>
+              <span class="method">Imbalanced classification</span>
+            </a>
+          </li>
+          <li class="project" data-kind="classification">
+            <a href="https://github.com/tapiwamesa/Wisconsin-Breast-Cancer-Classification" target="_blank" rel="noopener">
+              <h3>Breast tumour classification</h3>
+              <p>K-nearest neighbours and logistic regression on the 30 cell-nucleus features of the Wisconsin dataset.</p>
+              <span class="method">KNN, logistic regression</span>
+            </a>
+          </li>
+          <li class="project" data-kind="classification">
+            <a href="https://github.com/tapiwamesa/Multiclass-Alphabetical-Letter-Recognition" target="_blank" rel="noopener">
+              <h3>Letter recognition, A to Z</h3>
+              <p>A 26-class problem where a decision tree reached 86% accuracy against 77% for logistic regression.</p>
+              <span class="method">Multiclass classification</span>
+            </a>
+          </li>
+          <li class="project" data-kind="analytics">
+            <a href="https://github.com/tapiwamesa/Retail-Store-Sales-Analysis-in-SQL" target="_blank" rel="noopener">
+              <h3>Global superstore analysis</h3>
+              <p>SQL analysis of shipping costs, profit and discounting to find where operations lose margin.</p>
+              <span class="method">SQL</span>
+            </a>
+          </li>
+          <li class="project" data-kind="analytics">
+            <a href="https://github.com/tapiwamesa/Covid-19-Analysis-for-Indian_states" target="_blank" rel="noopener">
+              <h3>Covid-19 across Indian states</h3>
+              <p>An exploratory notebook comparing state-level Covid-19 statistics.</p>
+              <span class="method">pandas, matplotlib</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Repeated game -->
+    <section class="block" id="game">
+      <div class="wrap game-grid">
+        <div class="game-intro">
+          <h2>Play five rounds</h2>
+          <p>This is the Prisoner's Dilemma, repeated. Each round you choose to cooperate or defect, and so do I. I play tit-for-tat: I cooperate first, then copy whatever you did last.</p>
+          <p class="game-note">With a known final round, backward induction says rational players should defect every time. In lab experiments people cooperate far more than that, and that gap is what behavioural game theory sets out to explain.</p>
+        </div>
+
+        <div class="game-board">
+          <table class="payoff" aria-describedby="payoff-cap">
+            <caption id="payoff-cap">Payoffs (yours, mine)</caption>
+            <thead>
+              <tr><td></td><th scope="col">I cooperate</th><th scope="col">I defect</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">You cooperate</th><td data-cell="CC">3, 3</td><td data-cell="CD">0, 5</td></tr>
+              <tr><th scope="row">You defect</th><td data-cell="DC">5, 0</td><td data-cell="DD">1, 1</td></tr>
+            </tbody>
+          </table>
+
+          <div class="game-controls">
+            <button class="btn btn-solid" data-move="C">Cooperate</button>
+            <button class="btn btn-line" data-move="D">Defect</button>
+          </div>
+
+          <ol class="rounds" aria-label="Rounds played"></ol>
+          <p class="game-status" aria-live="polite">Round 1 of 5. Your move.</p>
+          <button class="game-reset" hidden>Play again</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="block" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Get in touch</h2>
+          <p>Open to analytics, operations research and decision-science roles, and to conversations about any of the work above.</p>
+        </div>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:tapiwamesah@gmail.com">tapiwamesah@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+263778911774">+263 778 911 774</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/tapiwamesa/" target="_blank" rel="noopener">linkedin.com/in/tapiwamesa</a></li>
+          <li><span>GitHub</span><a href="https://github.com/tapiwamesa" target="_blank" rel="noopener">github.com/tapiwamesa</a></li>
+          <li><span>Based in</span>Harare, Zimbabwe</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Tapiwa Mesa</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>
